@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Youssef Hussien</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="wrap">
+        <a href="#top" class="logo">youssef<span>.</span>dev</a>
+        <div class="navlinks">
+          <a href="#about">about</a>
+          <a href="#skills">stack</a>
+          <a href="#experience">experience</a>
+          <a href="#projects">projects</a>
+          <a href="#contact">contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">available for backend / full-stack roles</div>
+          <h1 class="name">
+            Youssef<br />Hussien<span class="accent">.</span>
+          </h1>
+          <p class="role">
+            A <strong>Backend &amp; Full-Stack Developer</strong> based in
+            Maadi, Cairo, building reliable APIs and full-stack products with
+            the <strong>MERN</strong> stack.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View projects →</a>
+            <a href="#contact" class="btn btn-ghost">Get in touch</a>
+          </div>
+        </div>
+
+        <div class="terminal" id="terminal">
+          <div class="term-bar">
+            <span class="dot r"></span><span class="dot y"></span
+            ><span class="dot g"></span>
+            <span class="term-title">GET /youssef — request</span>
+          </div>
+          <div class="term-body">
+            <div class="term-line">
+              <span class="cmd">$</span> curl https://api.youssef.dev/profile
+            </div>
+            <div class="term-out" id="termOut"></div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="tag">about</div>
+          <h2>Who's handling this request</h2>
+        </div>
+        <div class="about-grid reveal">
+          <div class="about-body">
+            <p>
+              I'm a 22-year-old developer living in
+              <strong>Maadi, Cairo</strong>, graduated from the Faculty of
+              Management Information Systems at
+              <strong>Modern Academy</strong> (2024). The same year, I completed
+              an intensive <strong>Full Stack Development</strong> program at
+              <strong>Route</strong>, where I built the frontend-to-backend
+              foundation I work from today.
+            </p>
+            <p>
+              My focus is the backend: designing REST APIs, modeling data,
+              handling auth, and making systems that hold up under real use. I
+              split time between a frontend internship at
+              <strong>IT Gate</strong> and backend training at
+              <strong>Dev Academy</strong>, so I'm comfortable owning a feature
+              end to end — schema to screen.
+            </p>
+            <p>
+              Outside of code: gym sessions, gaming, and planning the next trip.
+              I'm continuously pushing deeper into backend architecture and
+              looking for a team where I can grow into it.
+            </p>
+          </div>
+          <div class="facts">
+            <div class="fact-row">
+              <span>location</span><span>Maadi, Cairo, EG</span>
+            </div>
+            <div class="fact-row"><span>age</span><span>22</span></div>
+            <div class="fact-row">
+              <span>education</span><span>MIS, Modern Academy '24</span>
+            </div>
+            <div class="fact-row">
+              <span>bootcamp</span><span>Full Stack @ Route</span>
+            </div>
+            <div class="fact-row">
+              <span>internship</span><span>Frontend @ IT Gate</span>
+            </div>
+            <div class="fact-row">
+              <span>training</span><span>Backend @ Dev Academy</span>
+            </div>
+            <div class="fact-row">
+              <span>focus</span><span>Node.js / Express / MongoDB</span>
+            </div>
+            <div class="fact-row">
+              <span>status</span
+              ><span style="color: var(--teal)">open to work</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="tag">stack</div>
+          <h2>Endpoints I can hit</h2>
+        </div>
+        <div class="endpoint-groups reveal">
+          <div class="endpoint">
+            <span class="method get">GET</span>
+            <span class="path">/languages</span>
+            <div class="pills">
+              <span class="pill">JavaScript</span
+              ><span class="pill">TypeScript</span>
+              <span class="pill">HTML</span><span class="pill">CSS</span>
+            </div>
+          </div>
+          <div class="endpoint">
+            <span class="method get">GET</span>
+            <span class="path">/backend</span>
+            <div class="pills">
+              <span class="pill">Node.js</span
+              ><span class="pill">Express.js</span>
+              <span class="pill">MongoDB</span
+              ><span class="pill">Mongoose</span>
+              <span class="pill">SQL / Sequelize</span
+              ><span class="pill">JWT</span>
+            </div>
+          </div>
+          <div class="endpoint">
+            <span class="method get">GET</span>
+            <span class="path">/frontend</span>
+            <div class="pills">
+              <span class="pill">React</span
+              ><span class="pill">Responsive UI</span>
+            </div>
+          </div>
+          <div class="endpoint">
+            <span class="method post">POST</span>
+            <span class="path">/integrations</span>
+            <div class="pills">
+              <span class="pill">Stripe payments</span
+              ><span class="pill">Auth & Authorization</span>
+              <span class="pill">Real-time chat</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="tag">experience</div>
+          <h2>Request history</h2>
+        </div>
+        <div class="timeline reveal">
+          <div class="tl-item">
+            <div class="tl-date">2024</div>
+            <div class="tl-role">Full Stack Development Program</div>
+            <div class="tl-org">Route</div>
+            <div class="tl-desc">
+              Intensive training across the full stack — frontend fundamentals
+              through backend architecture — forming the base for everything
+              I've built since.
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date">2024</div>
+            <div class="tl-role">Backend Training</div>
+            <div class="tl-org">Dev Academy</div>
+            <div class="tl-desc">
+              Worked on real-world web development projects, strengthening
+              backend fundamentals: APIs, data modeling, and server-side logic.
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date">2024</div>
+            <div class="tl-role">Frontend Development Internship</div>
+            <div class="tl-org">IT Gate</div>
+            <div class="tl-desc">
+              Contributed to a large e-commerce project — built responsive pages
+              and shipped user-facing features used in production.
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date">2020 – 2024</div>
+            <div class="tl-role">B.Sc. Management Information Systems</div>
+            <div class="tl-org">Modern Academy</div>
+            <div class="tl-desc">
+              Graduated 2024, building the analytical foundation behind how I
+              approach systems and data.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="tag">projects</div>
+          <h2>Recent responses</h2>
+        </div>
+        <div class="projects reveal">
+          <div class="card">
+            <div class="card-top">
+              <span class="card-route">POST /projects/ecommerce-dashboard</span>
+              <span class="status">200 OK</span>
+            </div>
+            <div class="card-title">E-Commerce Dashboard</div>
+            <p class="card-desc">
+              A backend-driven dashboard with full authentication and
+              authorization, CRUD operations for products and orders, and live
+              payment processing via Stripe.
+            </p>
+            <a
+              class="card-link"
+              href="https://github.com/youssefHussien12/E-commerce-org-Backend"
+              target="_blank"
+              rel="noopener"
+              >↗ view repo</a
+            >
+            <div class="stack">
+              <span>Node.js</span><span>Express.js</span><span>MongoDB</span
+              ><span>Mongoose</span><span>Stripe</span>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-top">
+              <span class="card-route">POST /projects/social-app</span>
+              <span class="status">200 OK</span>
+            </div>
+            <div class="card-title">Facebook-Inspired Social App</div>
+            <p class="card-desc">
+              A modular, scalable social media backend: user management, post
+              creation, JWT authentication, and a real-time chat system.
+            </p>
+            <a
+              class="card-link"
+              href="https://github.com/youssefHussien12/Facebook"
+              target="_blank"
+              rel="noopener"
+              >↗ view repo</a
+            >
+            <div class="stack">
+              <span>Node.js</span><span>Express.js</span><span>SQL</span
+              ><span>Sequelize</span><span>JWT</span>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-top">
+              <span class="card-route">GET /projects/ecommerce-frontend</span>
+              <span class="status">200 OK</span>
+            </div>
+            <div class="card-title">E-Commerce Frontend</div>
+            <p class="card-desc">
+              Responsive pages and key user-facing features built during a
+              front-end internship on a large-scale e-commerce platform.
+            </p>
+            <a
+              class="card-link"
+              href="https://github.com/youssefHussien12/Freash-Cart"
+              target="_blank"
+              rel="noopener"
+              >↗ view repo</a
+            >
+            <div class="stack">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span
+              ><span>Responsive Design</span>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-top">
+              <span class="card-route">POST /projects/sara7a-app</span>
+              <span class="status">200 OK</span>
+            </div>
+            <div class="card-title">Sara7a — Anonymous Messaging App</div>
+            <p class="card-desc">
+              An anonymous messaging application built on a classic MVC
+              architecture, letting users receive honest, unattributed messages
+              through shareable profile links.
+            </p>
+            <a
+              class="card-link"
+              href="https://github.com/youssefHussien12/Sara7a-App-MVC"
+              target="_blank"
+              rel="noopener"
+              >↗ view repo</a
+            >
+            <div class="stack">
+              <span>Node.js</span><span>Express.js</span><span>MongoDB</span
+              ><span>MVC</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap reveal">
+        <div class="section-head">
+          <div class="tag">contact</div>
+          <h2>Open a connection</h2>
+        </div>
+        <div class="contact-panel">
+          <div class="contact-copy">
+            <h3>Let's build something.</h3>
+            <p>
+              I'm actively looking for Backend, Full-Stack, or Node.js Developer
+              roles. Reach out — I respond fast.
+            </p>
+            <div class="contact-list">
+              <a
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=yossefhussienm@gmail.com"
+                target="_blank"
+                rel="noopener"
+                >✉ email me suggested changes</a
+              >
+              <a
+                href="https://github.com/youssefHussien12"
+                target="_blank"
+                rel="noopener"
+                >⌥ github.com/youssefHussien12</a
+              >
+              <a
+                href="https://www.linkedin.com/in/youssef-hussien-b0357a251"
+                target="_blank"
+                rel="noopener"
+                >in linkedin.com/in/youssef-hussien-b0357a251</a
+              >
+            </div>
+          </div>
+          <div class="req-block">
+            <span class="k2">POST</span> /contact
+            <span class="s2">HTTP/1.1</span><br />
+            Host: youssef.dev<br />
+            Content-Type: application/json<br /><br />
+            {<br />
+            &nbsp;&nbsp;<span class="k2">"name"</span>:
+            <span class="s2">"Youssef Hussien"</span>,<br />
+            &nbsp;&nbsp;<span class="k2">"role"</span>:
+            <span class="s2">"Backend / Full-Stack Developer"</span>,<br />
+            &nbsp;&nbsp;<span class="k2">"location"</span>:
+            <span class="s2">"Maadi, Cairo"</span>,<br />
+            &nbsp;&nbsp;<span class="k2">"status"</span>:
+            <span class="s2">"open_to_work"</span><br />
+            }
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Youssef Hussien — built with Javascript energy, shipped as HTML/CSS.
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
